@@ -1,0 +1,95 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc;
+    color: #1f2937;
+}
+
+.form-page-header {
+    background: linear-gradient(120deg, #ffc107, #ffd75d) !important;
+}
+
+.form-container {
+    max-width: 1080px;
+}
+
+.breadcrumb-form {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    color: #6b7280;
+}
+
+.breadcrumb-form a {
+    color: #8a6500;
+    text-decoration: none;
+}
+
+.form-step-card {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.option-card {
+    display: block;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.85rem;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.option-card input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.option-content {
+    padding: 1rem;
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.option-content i {
+    font-size: 1.1rem;
+    color: #8a6500;
+}
+
+.option-card:hover {
+    transform: translateY(-2px);
+    border-color: #ffc107;
+}
+
+.option-card input:checked + .option-content {
+    border-radius: 0.8rem;
+    background-color: #fff7df;
+    box-shadow: inset 0 0 0 1px #ffc107;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.75rem;
+}
+
+.btn-secundario {
+    border: 2px solid #d1d5db;
+    color: #374151;
+}
+
+.btn-secundario:hover {
+    background-color: #f3f4f6;
+}
+
+@media (max-width: 767.98px) {
+    .form-page-header .display-4 {
+        font-size: 1.9rem;
+    }
+
+    .form-buttons-wrapper .btn {
+        width: 100%;
+    }
+}

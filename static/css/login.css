@@ -1,0 +1,56 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle at top right, #ffe7a3 0%, #fff9e8 40%, #f7f7f7 100%);
+    color: #1f2937;
+}
+
+.navbar {
+    backdrop-filter: blur(6px);
+}
+
+.login-section {
+    display: flex;
+    align-items: center;
+}
+
+.login-section .card {
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.75rem;
+    border-color: #d1d5db;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.2);
+}
+
+code.text-warning {
+    color: #8a6500 !important;
+}
+
+@media (max-width: 991.98px) {
+    .position-fixed.bottom-0.end-0 {
+        position: static !important;
+        max-width: 100% !important;
+        margin: 1rem auto !important;
+        width: min(92vw, 540px);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .login-section {
+        margin-top: 64px !important;
+        min-height: calc(100vh - 64px) !important;
+        padding-top: 1rem !important;
+    }
+
+    .card-header h2 {
+        font-size: 1.5rem;
+    }
+}

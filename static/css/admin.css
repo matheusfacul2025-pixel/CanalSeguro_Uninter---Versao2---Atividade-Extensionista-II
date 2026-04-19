@@ -1,0 +1,105 @@
+:root {
+    --color-gray-900: #111827;
+    --color-gray-700: #374151;
+    --color-gray-600: #6b7280;
+    --color-border: #e5e7eb;
+    --shadow-soft: 0 10px 30px rgba(15, 23, 42, 0.07);
+    --radius-lg: 1rem;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc !important;
+    color: var(--color-gray-900);
+}
+
+.stat-card-admin,
+.card {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.1);
+}
+
+.stat-icon-wrapper {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background-color: rgba(0, 0, 0, 0.04) !important;
+}
+
+.dashboard-hero {
+    background: linear-gradient(120deg, #ffc107 0%, #ffd95a 100%) !important;
+}
+
+.charts-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%) !important;
+}
+
+.charts-section .card-header {
+    background-color: transparent !important;
+}
+
+.filters-section {
+    position: sticky;
+    top: 56px;
+    z-index: 10;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+}
+
+#denunciasContainer .card {
+    border: 1px solid var(--color-border) !important;
+    box-shadow: none;
+}
+
+#denunciasContainer .card:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.modal-content {
+    border-radius: var(--radius-lg);
+}
+
+canvas {
+    max-width: 100%;
+}
+
+#infoTipos,
+#infoStatus,
+#infoTimeline {
+    display: flex;
+    gap: 0.5rem 1rem;
+    flex-wrap: wrap;
+    border-top: 1px dashed var(--color-border);
+    padding-top: 0.75rem;
+}
+
+@media (max-width: 991.98px) {
+    .container {
+        padding-inline: 1rem;
+    }
+
+    .filters-section {
+        position: static;
+    }
+}
+
+@media (max-width: 767.98px) {
+    #statsGrid .col-md-6,
+    .row.g-3 > .col-md-4 {
+        width: 100%;
+    }
+
+    .d-flex.justify-content-between.align-items-center.mb-4 {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 0.75rem;
+    }
+}
